@@ -1,39 +1,56 @@
-# Hi, I'm Saurabh Singh 👋
+<div align="center">
+
+# Saurabh Singh
 
 ### 🎮 Game Developer & Product Builder
 
-> Turning small ideas into real experiences.
+**Turning small ideas into real experiences.**
 
-**Prototype → Build → Launch**
+`Prototype → Build → Launch`
 
-I build browser games, interactive experiences, and useful digital products. I enjoy starting with a simple idea, building a working prototype, learning from it, and turning it into something people can actually use.
+[![Instagram](https://img.shields.io/badge/Instagram-%40shaurabhbuilds-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shaurabhbuilds/)
+[![GitHub](https://img.shields.io/badge/GitHub-Kachhawah-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kachhawah)
+[![Location](https://img.shields.io/badge/Indore-India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
-## 🚀 Featured Project
-
-### [PdfPapa](https://github.com/Kachhawah/PdfPapa)
-A powerful, private, and free web PDF editor and suite designed to make everyday PDF work easier.
-
-## 🧪 Experiments
-
-- [PuraniKitab](https://github.com/Kachhawah/PuraniKitab) — a web experiment built with HTML.
-- [Ratkichhat](https://github.com/Kachhawah/Ratkichhat) — a small interactive web experience.
-
-## 🛠️ Currently Exploring
-
-- Browser-based games
-- Interactive storytelling
-- Useful web tools
-- Product prototyping
-
-## 💻 Working With
-
-`JavaScript` `TypeScript` `HTML` `CSS` `Java`
-
-## 📫 Connect
-
-- Instagram: [@shaurabhbuilds](https://www.instagram.com/shaurabhbuilds/)
-- Location: Indore, India
+</div>
 
 ---
 
+## About
+
+I build **browser games, interactive experiences, and useful digital products**. My approach is simple: start with a clear idea, build a working prototype, refine the experience, and launch something people can actually use.
+
+I am especially interested in products that feel playful, practical, and memorable.
+
+## Featured Work
+
+| Project | What it is | Focus |
+| --- | --- | --- |
+| **[PdfPapa](https://github.com/Kachhawah/PdfPapa)** | A powerful, private, and free web PDF editor and suite | Productivity · Web App · PDF Tools |
+| **[PuraniKitab](https://github.com/Kachhawah/PuraniKitab)** | A small interactive web experiment | HTML · Interaction · Experiment |
+| **[Ratkichhat](https://github.com/Kachhawah/Ratkichhat)** | A small interactive web experience | HTML · Storytelling · Experiment |
+
+## Current Focus
+
+- 🎮 Browser-based games with memorable mechanics
+- 🧩 Interactive storytelling and playful interfaces
+- 🛠️ Useful web tools that solve everyday problems
+- 🚀 Rapid prototyping from idea to launch
+
+## Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+## Building Philosophy
+
+> Small ideas become powerful when they are built, tested, and shared with real people.
+
+<div align="center">
+
 **Building in public, one project at a time.**
+
+</div>
