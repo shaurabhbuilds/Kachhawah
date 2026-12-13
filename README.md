@@ -8,7 +8,9 @@
 
 `Prototype → Build → Launch`
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40shaurabhbuilds-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shaurabhbuilds/)
+[![ShaurabhBuilds](https://img.shields.io/badge/ShaurabhBuilds-%40shaurabhbuilds-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shaurabhbuilds/)
+[![EkAurDuniya](https://img.shields.io/badge/EkAurDuniya-%40ekaurduniya-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ekaurduniya/)
+[![YouTube](https://img.shields.io/badge/YouTube-EkAurDuniya-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ekaurduniyaofficial)
 [![GitHub](https://img.shields.io/badge/GitHub-Kachhawah-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kachhawah)
 [![Location](https://img.shields.io/badge/Indore-India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
