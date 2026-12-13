@@ -1,3 +1,5 @@
+![Saurabh Singh — Game Developer & Product Builder](assets/github-profile-banner.jpg)
+
 <div align="center">
 
 # Saurabh Singh
