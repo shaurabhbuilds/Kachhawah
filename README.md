@@ -13,7 +13,7 @@
 [![ShaurabhBuilds](https://img.shields.io/badge/ShaurabhBuilds-%40shaurabhbuilds-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shaurabhbuilds/)
 [![EkAurDuniya](https://img.shields.io/badge/EkAurDuniya-%40ekaurduniya-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ekaurduniya/)
 [![YouTube](https://img.shields.io/badge/YouTube-EkAurDuniya-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ekaurduniyaofficial)
-[![GitHub](https://img.shields.io/badge/GitHub-Kachhawah-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kachhawah)
+[![GitHub](https://img.shields.io/badge/GitHub-shaurabhbuilds-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shaurabhbuilds)
 [![Location](https://img.shields.io/badge/Indore-India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -30,9 +30,9 @@ I am especially interested in products that feel playful, practical, and memorab
 
 | Project | What it is | Focus |
 | --- | --- | --- |
-| **[PdfPapa](https://github.com/Kachhawah/PdfPapa)** | A powerful, private, and free web PDF editor and suite | Productivity · Web App · PDF Tools |
-| **[PuraniKitab](https://github.com/Kachhawah/PuraniKitab)** | A small interactive web experiment | HTML · Interaction · Experiment |
-| **[Ratkichhat](https://github.com/Kachhawah/Ratkichhat)** | A small interactive web experience | HTML · Storytelling · Experiment |
+| **[PdfPapa](https://github.com/shaurabhbuilds/PdfPapa)** | A powerful, private, and free web PDF editor and suite | Productivity · Web App · PDF Tools |
+| **[PuraniKitab](https://github.com/shaurabhbuilds/PuraniKitab)** | A small interactive web experiment | HTML · Interaction · Experiment |
+| **[Ratkichhat](https://github.com/shaurabhbuilds/Ratkichhat)** | A small interactive web experience | HTML · Storytelling · Experiment |
 
 ## Current Focus
 
